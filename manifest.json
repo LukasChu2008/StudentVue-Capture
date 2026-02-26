@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "StudentVUE Gradebook Capture",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "debugger",
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*/"
+  ],
+  "background": {
+    "service_worker": "service_worker.js"
+  }
+}
