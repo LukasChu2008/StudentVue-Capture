@@ -1,19 +1,32 @@
 {
   "manifest_version": 3,
-  "name": "StudentVUE Gradebook Capture",
-  "version": "1.0.0",
+  "name": "Gradeify BSD StudentVUE Capture",
+  "version": "1.2.0",
   "action": {
     "default_popup": "popup.html"
   },
   "permissions": [
     "debugger",
     "tabs",
-    "storage"
+    "storage",
+    "scripting"
   ],
   "host_permissions": [
-    "https://*/"
+    "https://wa-bsd405-psv.edupoint.com/*",
+    "https://gradeify25.onrender.com/*",
+    "https://gradeify.org/*",
+    "https://www.gradeify.org/*"
   ],
   "background": {
     "service_worker": "service_worker.js"
-  }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://wa-bsd405-psv.edupoint.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
 }

@@ -1,0 +1,1 @@
+console.log("Gradeify BSD content script loaded.");
